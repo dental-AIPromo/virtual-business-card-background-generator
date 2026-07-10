@@ -41,7 +41,9 @@ jobs:
         run: |
           mkdir -p site/dev
           cp -R main-src/docs/. site/
-          cp -R dev-src/docs/. site/dev/
+          if [ -d dev-src/docs ]; then
+            cp -R dev-src/docs/. site/dev/
+          fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
