@@ -32,7 +32,7 @@ GitHub Pages は Actions deploy で配信します。`main` と `dev` の `docs/
 - 現時点でこのリポジトリに確認できる配布物は `docs/` 配下の静的ファイルです
 - `package.json`、`src/`、依存ロックファイル、ビルド手順は確認できません
 - Pages の公開は `.github/workflows/deploy-pages.yml` で行います
-- `docs/assets/index-BsyVD1d0.js` には React の MIT ライセンス表示が含まれるため、第三者ライセンス案内は `docs/THIRD_PARTY_NOTICES.txt` を参照してください
+- `docs/assets/` 配下のJSバンドルには React の MIT ライセンス表示が含まれるため、第三者ライセンス案内は `docs/THIRD_PARTY_NOTICES.txt` を参照してください
 
 ## ライセンス
 
