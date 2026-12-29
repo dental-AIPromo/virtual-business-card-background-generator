@@ -2,7 +2,7 @@
 
 Copyright 2026 エンパワーヘルスケア株式会社
 
-このリポジトリは `Apache License 2.0` で公開しています。
+このリポジトリは `GPL-3.0-only` で公開しています。
 著作権者は エンパワーヘルスケア株式会社 です。詳細は [LICENSE](./LICENSE) と [NOTICE](./NOTICE) を参照してください。
 このリポジトリは公開ページ配信用です。  
 GitHub Pages は Actions deploy で配信します。`main` と `dev` の `docs/` を組み立てて、それぞれ `/` と `/dev/` に公開します。
@@ -61,5 +61,5 @@ GitHub Pages は Actions deploy で配信します。`main` と `dev` の `docs/
 
 ## ライセンス
 
-- ライセンス: `Apache-2.0`
+- ライセンス: `GPL-3.0-only`
 - 著作権者: エンパワーヘルスケア株式会社
