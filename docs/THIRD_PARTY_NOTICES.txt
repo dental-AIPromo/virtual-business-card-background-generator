@@ -1,0 +1,2 @@
+This repository's published bundle includes React code.
+The bundle contains React license comments indicating that React source code is licensed under the MIT license.
